@@ -1,0 +1,23 @@
+.fixed-image-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  }
+  
+  .fixed-image {
+    width: 500px;
+    height: auto;
+    border-radius: 8px;
+  }
+  
+  .fixed-image-container h3 {
+    margin-top: 10px;
+    color: #1e1e1e;
+    font-size: 18px;
+    text-align: center;
+  }
+  
